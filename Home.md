@@ -5,7 +5,7 @@
 ## Description
 It is microservice architecture using 3 service. In this project we are assuming that an employee working in a department will have same salary as the other employee working in the same department with same designation.So we can fetch the salary of the employee using the mapping of department and employee :
 
-1) API gateway: It is a welcome page running on `http://localhost:8090`. And gateway of 3 services.
+1) ####API gateway: It is a welcome page running on `http://localhost:8090`. It is gateway for 3 services.
 
 2) #### [onboarding an employee service](https://github.com/satyamsah/microservice/tree/master/employee-onboard-service-javaspring): 
    It is used to register an employee . It will ask for basic info of new employee: Name,Designation, Department,Gender. It is written is "java-spring-boot"
