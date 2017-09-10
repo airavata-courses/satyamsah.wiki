@@ -5,14 +5,16 @@
 ## Description
 It is microservice architecture using 3 service. In this project we are assuming that an employee working in a department will have same salary as the other employee working in the same department with same designation.So we can fetch the salary of the employee using the mapping of department and employee :
 
-1) ####API gateway: It is a welcome page running on `http://localhost:8090`. It is gateway for 3 services.
+1) [UI interfaces](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/web-interfaces): The starting point is welcome page running on `http://localhost:8090/`. It is linked to all the UIs running on port 8090.
 
-2) #### [onboarding an employee service](https://github.com/satyamsah/microservice/tree/master/employee-onboard-service-javaspring): 
-   It is used to register an employee . It will ask for basic info of new employee: Name,Designation, Department,Gender. It is written is "java-spring-boot"
-3) #### [department-salary service](https://github.com/satyamsah/microservice/tree/master/create-deptmentandsalary-service-python):
-   It is use to invoke POST operation to create a table. It will have department, designation and salary. It means employees with same  designation in the same department will have same salary. It is written in "python and flask"
-4) #### [getting the salary of an employee service](https://github.com/satyamsah/microservice/tree/master/fetch-salary-service-nodejs): 
-   While entering the employee Id you will get the salary of that employee.Its starting point is java-spring which is calling a service    in "node-js" service to retrive the information of salary
+2) [API gateway](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/gateway-api): All the calls from each of UIs for respective microservice is calling respecting request mapping method in the API gateway service running in port 9999. It is written in node-js.
+
+3) #### [onboarding an employee service](https://github.com/satyamsah/microservice/tree/master/employee-onboard-service-javaspring): 
+   It is used to register an employee . It will ask for basic info of new employee: Name,Designation, Department,Gender. It is written is "java-spring-boot". It is running at port 9090.
+4) #### [department-salary service](https://github.com/satyamsah/microservice/tree/master/create-deptmentandsalary-service-python):
+   It is use to invoke POST operation to create a table. It will have department, designation and salary. It means employees with same  designation in the same department will have same salary. It is written in "python and flask". It is running at port 5002.
+5) #### [getting the salary of an employee service](https://github.com/satyamsah/microservice/tree/master/fetch-salary-service-nodejs): 
+   While entering the employee Id you will get the salary of that employee.Its starting point is java-spring(running at port 9090) which is calling a service in "node-js" service(running at port 3000) to retrieve the information of salary.
 
 
 ## Pre- requisite 
@@ -35,7 +37,7 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
 2) [create-salaryslab.sql](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/sqlscript/create-salaryslab.sql) : It is creating a salaryslab table with dept , deignation and salary as columns.The reason is to create a relation between department and designation to map them to fixed salary.It means employees with same designation in the same department will have same salary.
 
 
-## Booting the micoservices :
+## Booting the 3 micoservices, UI server, Gateway API server:
 
 1) ##### booting the UI server: 
     Run the jar located [web-interfaces](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/web-interfaces/target/demo-0.0.1-SNAPSHOT.jar). It will run this service at port 8090:
@@ -58,7 +60,7 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
    type `python salary.py` to start the service
 
 4) ##### getting the salary of an employee service (nodejs):
-   You can change directory to [fetch-salary-service-nodej](https://github.com/satyamsah/microservice/tree/master/fetch-salary-service-nodejs). 
+   You can change directory to [fetch-salary-service-nodej](https://github.com/satyamsah/microservice/tree/master/fetch-salary-service-nodejs). It will run the  service in port 3000.
 
     a) type npm install on terminal/commandline which will download all the dependencies specified in [package.json]
    
