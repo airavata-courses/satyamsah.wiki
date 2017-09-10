@@ -78,7 +78,7 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
 
 #### Proper Use-case scenario for testing end-to-end integration: 
 
-1) So as to get proper flow thr whole project , one needs to enter proper entry in [http://localhost:8090/addemployee.html](https://github.com/satyamsah/microservice/blob/master/web/addemployee.html)
+1) one needs to feed-in proper entry in [http://localhost:8090/addemployee.html](https://github.com/satyamsah/microservice/blob/master/web/addemployee.html)
 
    First Name : Kumar  
    Gender : Male  
