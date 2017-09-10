@@ -78,20 +78,20 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
 
 #### Proper Use-case scenario for testing end-to-end integration: 
 
-1) So as to get proper flow thr whole project , one needs to enter proper entry in [addemployee.html](https://github.com/satyamsah/microservice/blob/master/web/addemployee.html) 
+1) So as to get proper flow thr whole project , one needs to enter proper entry in [http://localhost:8090/addemployee.html](https://github.com/satyamsah/microservice/blob/master/web/addemployee.html)
 
    First Name : Kumar  
    Gender : Male  
    Department : IT  
    Designation: SDE1  
 
-2) And the same kind of entry in the [addSalarySlab.html](https://github.com/satyamsah/microservice/blob/master/web/addSalarySlab.html):
+2) And the same kind of entry in the [http://localhost:8090/addSalarySlab.html](https://github.com/satyamsah/microservice/blob/master/web/addSalarySlab.html):
 
    Designation: SDE1  
    Department : IT  
    Salary: 20000  
 
-3) Now,when navigate to [FindSalary.html](https://github.com/satyamsah/microservice/blob/master/web/FindSalary.html) and enter:
+3) Now,when navigate to [http://localhost:8090/FindSalary.html](https://github.com/satyamsah/microservice/blob/master/web/FindSalary.html) and enter:
 
    Enter employee Id:(only numeric): 1  
 
