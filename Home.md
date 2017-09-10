@@ -67,7 +67,6 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
     b) type node server.js to boot the server
 
 # consuming the micoservies using UI
-we can access the link [here](https://github.com/satyamsah/microservice/tree/master/web) to access the web UI
 
 1) [http://localhost:8090/](https://github.com/satyamsah/microservice/blob/master/web/Welcome.html) : Welcome link for all the services. 
 
@@ -77,7 +76,7 @@ we can access the link [here](https://github.com/satyamsah/microservice/tree/mas
 
 4) [http://localhost:8090/FindSalary.html](https://github.com/satyamsah/microservice/blob/master/web/FindSalary.html) : It will ask for Employee id to fetch the salary of the employee. Only numeric values are allowed. It will contact both the employee table and  salaryslab table. The employee id is auto-genreted numeric and is hidden from user's input. It starts from 1.The call will redirect to the gateway API port 9999.
 
-#### Note : 
+#### Proper Use-case scenario for testing end-to-end integration: 
 
 1) So as to get proper flow thr whole project , one needs to enter proper entry in [addemployee.html](https://github.com/satyamsah/microservice/blob/master/web/addemployee.html) 
 
