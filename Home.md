@@ -68,7 +68,7 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
 
 ### consuming the micoservies using UI. Type the following entries in browser.
 
-1) http://localhost:8090/: Welcome link for all the services. 
+1) http://localhost:8090/: Welcome link for all the services. The links in the page will redirect to the following 3 mentioned web-links.
 
 2) http://localhost:8090/addemployee.html : It will ask for basic info of new employee: Name,Designation, Department,Gender. It will save the information in the employee table.The call will redirect to the gateway API port 9999.
 
