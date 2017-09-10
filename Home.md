@@ -11,7 +11,7 @@ It is microservice architecture using 3 service. In this project we are assuming
 
 3) #### [onboarding an employee service](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/employee-onboard-service-javaspring): 
    It is used to register an employee . It will ask for basic info of new employee: Name,Designation, Department,Gender. It is written is "java-spring-boot". It is running at port 9090.
-4) #### [department-salary service]https://github.com/airavata-courses/satyamsah/tree/master/assignment1/create-deptmentandsalary-service-python):
+4) #### [department-salary service](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/create-deptmentandsalary-service-python):
    It is use to invoke POST operation to create a table. It will have department, designation and salary. It means employees with same  designation in the same department will have same salary. It is written in "python and flask". It is running at port 5002.
 5) #### [getting the salary of an employee service](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/fetch-salary-service-nodejs): 
    While entering the employee Id you will get the salary of that employee.Its starting point is java-spring(running at port 9090) which is calling a service in "node-js" service(running at port 3000) to retrieve the information of salary.
@@ -66,7 +66,7 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
    
     b) type node server.js to boot the server
 
-# consuming the micoservies using UI. Type the following entries in browser.
+### consuming the micoservies using UI. Type the following entries in browser.
 
 1) http://localhost:8090/: Welcome link for all the services. 
 
