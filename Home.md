@@ -91,7 +91,7 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
    Department : IT  
    Salary: 20000  
 
-3) Now,when navigate to `http://localhost:8090/FindSalary.html` and enter:
+3) Now,when navigate to `http://localhost:8090/FindSalary.html` and enter employee Id, e.g. 1 :
 
    Enter employee Id:(only numeric): 1  
 
