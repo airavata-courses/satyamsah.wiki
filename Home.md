@@ -78,20 +78,20 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
 
 #### Proper Use-case scenario for testing end-to-end integration: 
 
-1) one needs to feed-in proper entry in [http://localhost:8090/addemployee.html]
+1) one needs to feed-in proper entry in `http://localhost:8090/addemployee.html`
 
    First Name : Kumar  
    Gender : Male  
    Department : IT  
    Designation: SDE1  
 
-2) And the same kind of entry in the [http://localhost:8090/addSalarySlab.html]:
+2) And the same kind of entry in the `http://localhost:8090/addSalarySlab.html`:
 
    Designation: SDE1  
    Department : IT  
    Salary: 20000  
 
-3) Now,when navigate to [http://localhost:8090/FindSalary.html](https://github.com/satyamsah/microservice/blob/master/web/FindSalary.html) and enter:
+3) Now,when navigate to `http://localhost:8090/FindSalary.html` and enter:
 
    Enter employee Id:(only numeric): 1  
 
