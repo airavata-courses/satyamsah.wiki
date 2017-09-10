@@ -45,9 +45,9 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
 2) ##### booting the gateway server (nodejs):
    You can change directory to [gateway-api](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/gateway-api).It will run this service at port 9999.
 
-    a) type npm install on terminal/commandline which will download all the dependencies specified in [package.json]
+    a) type `npm install` on terminal/commandline which will download all the dependencies specified in [package.json]
    
-    b) type node `gateway.js` to boot the gateway server
+    b) type `node gateway.js` to boot the gateway server
 
 3) ##### onboarding an employee service(java spring boot):
    Run the jar located [employee-onboard-service-javaspring](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/employee-onboard-service-javaspring/target/demo-0.0.1-SNAPSHOT.jar). It will run this service at port 9090:
@@ -62,9 +62,9 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
 4) ##### getting the salary of an employee service (nodejs):
    You can change directory to [fetch-salary-service-nodej](https://github.com/satyamsah/microservice/tree/master/fetch-salary-service-nodejs). It will run the  service in port 3000.
 
-    a) type npm install on terminal/commandline which will download all the dependencies specified in [package.json]
+    a) type `npm install` on terminal/commandline which will download all the dependencies specified in [package.json]
    
-    b) type node server.js to boot the server
+    b) type `node server.js` to boot the server
 
 ### consuming the micoservies using UI. Type the following entries in browser.
 
