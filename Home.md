@@ -37,36 +37,43 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
 
 ## Booting the micoservices :
 
-1) ##### booting the API gateway: 
-    Run the jar located [employee-onboard-service-javaspring](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/APIGateway/target/demo-0.0.1-SNAPSHOT.jar). It will run this service at port 8090:
+1) ##### booting the UI server: 
+    Run the jar located [web-interfaces](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/web-interfaces/target/demo-0.0.1-SNAPSHOT.jar). It will run this service at port 8090:
 
-2) ##### onboarding an employee service(java spring boot):
-   Run the jar located [employee-onboard-service-javaspring](https://github.com/satyamsah/microservice/blob/master/employee-onboard-service-javaspring/target/demo-0.0.1-SNAPSHOT.jar). It will run this service at port 8080:
+2). ##### booting the gateway server (nodejs):
+   You can change directory to [gateway-api](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/gateway-api). 
+
+    a) type npm install on terminal/commandline which will download all the dependencies specified in [package.json]
    
-   type `java -jar demo-0.0.1-SNAPSHOT.jar` to boot the server
+    b) type node `gateway.js` to boot the gateway server
+
+3) ##### onboarding an employee service(java spring boot):
+   Run the jar located [employee-onboard-service-javaspring](https://github.com/satyamsah/microservice/blob/master/employee-onboard-service-javaspring/target/demo-0.0.1-SNAPSHOT.jar). It will run this service at port 9090:
+   
+   type `java -jar demo-0.0.1-SNAPSHOT.jar` to start the service
 
 3) ##### department-salary service( python-flask): 
-   we can enable this service by changing directory to [create-deptmentandsalary-service-python](https://github.com/satyamsah/microservice/blob/master/create-deptmentandsalary-service-python) and run salary.py.It will run the          service in port 5002:
+   we can enable this service by changing directory to [create-deptmentandsalary-service-python](https://github.com/satyamsah/microservice/blob/master/create-deptmentandsalary-service-python) and run salary.py.It will run the  service in port 5002:
 
-   type `python salary.py` to boot the server
+   type `python salary.py` to start the service
 
 4) ##### getting the salary of an employee service (nodejs):
    You can change directory to [fetch-salary-service-nodej](https://github.com/satyamsah/microservice/tree/master/fetch-salary-service-nodejs). 
 
-    a) type npm install on terminal/commandline which will download all the dependenies specified in [package.json]
+    a) type npm install on terminal/commandline which will download all the dependencies specified in [package.json]
    
     b) type node server.js to boot the server
 
 # consuming the micoservies using UI
 we can access the link [here](https://github.com/satyamsah/microservice/tree/master/web) to access the web UI
 
-1) [http://localhost:8090/](https://github.com/satyamsah/microservice/blob/master/web/Welcome.html) : Welcome link for all the services.The API Gateway. 
+1) [http://localhost:8090/](https://github.com/satyamsah/microservice/blob/master/web/Welcome.html) : Welcome link for all the services. 
 
-2) [http://localhost:8090/addemployee.html](https://github.com/satyamsah/microservice/blob/master/web/addemployee.html) : It will ask for basic info of new employee: Name,Designation, Department,Gender. It will save the information in the employee table
+2) [http://localhost:8090/addemployee.html](https://github.com/satyamsah/microservice/blob/master/web/addemployee.html) : It will ask for basic info of new employee: Name,Designation, Department,Gender. It will save the information in the employee table.The call will redirect to the gateway API port 9999.
 
-3) [http://localhost:8090/addSalarySlab.html](https://github.com/satyamsah/microservice/blob/master/web/addSalarySlab.html) : It will ask for Department, Designation and Salary assigned. The salary is mapped to dept and designation. It will save the information in the salaryslab table.
+3) [http://localhost:8090/addSalarySlab.html](https://github.com/satyamsah/microservice/blob/master/web/addSalarySlab.html) : It will ask for Department, Designation and Salary assigned. The salary is mapped to dept and designation. It will save the information in the salaryslab table.The call will redirect to the gateway API port 9999.
 
-4) [http://localhost:8090/FindSalary.html](https://github.com/satyamsah/microservice/blob/master/web/FindSalary.html) : It will ask for Employee id to fetch the salary of the employee. Only numeric values are allowed. It will contact both the employee table and  salaryslab table. The employee id is auto-genreted numeric and is hidden from user's input. It starts from 1.
+4) [http://localhost:8090/FindSalary.html](https://github.com/satyamsah/microservice/blob/master/web/FindSalary.html) : It will ask for Employee id to fetch the salary of the employee. Only numeric values are allowed. It will contact both the employee table and  salaryslab table. The employee id is auto-genreted numeric and is hidden from user's input. It starts from 1.The call will redirect to the gateway API port 9999.
 
 #### Note : 
 
