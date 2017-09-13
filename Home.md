@@ -29,8 +29,10 @@ Steps to run the application in web-ui server on docker:
 
 3)  `sudo docker run -p 9090:9090 spring-boot-employee-onboard`
 
+RabbitMQ  Instruction:
 
-Make sure the web application is also running on 7778.
+java-spring-microservice  is interacting with node-js microservice using RabbitMQ RPC protocol. In this the java-spring-microservice is acting as a client and node-js microservice is acting as a server.
+
 
 ![alt text](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/workflowdiagram.PNG)
 ## Description
