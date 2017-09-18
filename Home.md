@@ -1,38 +1,6 @@
 
 # Employee-Department-Salary Service
 
-Steps to run the web-ui server on docker :
-1) cd to [web-interface](https://github.com/airavata-courses/satyamsah/tree/assignment2/assignment2/web-interfaces)
-
-2) `sudo docker build -f Dockerfile -t spring-boot-web-interface . `
-
-3)  `sudo docker run -p 8090:8090 spring-boot-web-interface`
-
-4) `docker restart conatinerid` 
-
-
-Dockerized mysql :
-
-1) `docker pull mysql/mysql-server`
-
-2) `sudo docker run --name mysql-container -e MYSQL_ROOT_PASSWORD=root123 -d mysql/mysql-server`
-
-3) `sudo docker exec -it mysql-container mysql -uroot -p` and give the password set for the mysql connection.
-
-4) `sudo docker exec -it mysql-container bash` and  `mysql -u root -p`
-
-Steps to run the application in web-ui server on docker:
-
-1) cd to [employee-spring-service](https://github.com/airavata-courses/satyamsah/tree/assignment2/assignment2/employee-onboard-service-javaspring)
-
-2)  `sudo docker build -f Dockerfile -t spring-boot-employee-onboard . `
-
-3)  `sudo docker run -p 9090:9090 spring-boot-employee-onboard`
-
-RabbitMQ  Instruction:
-
-java-spring-microservice  is interacting with node-js microservice using RabbitMQ RPC protocol. In this the java-spring-microservice is acting as a client and node-js microservice is acting as a server.
-
 
 ![alt text](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/workflowdiagram.PNG)
 ## Description
@@ -48,56 +16,8 @@ It is microservice architecture using 3 service. In this project we are assuming
    It is use to invoke POST operation to create a table. It will have department, designation and salary. It means employees with same  designation in the same department will have same salary. It is written in "python and flask". It is running at port 5002.
 5) #### [getting the salary of an employee service](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/fetch-salary-service-nodejs): 
    While entering the employee Id you will get the salary of that employee.Its starting point is java-spring(running at port 9090) which is calling a service in "node-js" service(running at port 3000) to retrieve the information of salary.
-
-
-## Pre- requisite 
-1)  install java 8 using this [link](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and configure      the classpath
-2) install [mysql](https://dev.mysql.com/downloads/mysql/) if not installed
-3) install [python3](https://www.python.org/downloads/) if not installed
-4) Install pip3 in ubuntu by typing `sudo apt-get install python3-pip` .Link for [pip](https://pip.pypa.io/en/stable/installing/).
-5) type `sudo pip3 install flask` on terminal/commandline to install [flask](https://pypi.python.org/pypi/Flask) 
-6) type  `sudo apt-get install python3-pymysql` in ubuntu to [install python msql connector](https://pypi.python.org/pypi/PyMySQL/0.7.6)
-
-6) install [NodeJS](https://nodejs.org/en/download/) or in ubuntu type `sudo apt-get install nodejs`
-7. confirm that nodjs has been installed by typing `node --version` on terminal/commandline
-8. Install [npm](https://www.npmjs.com/get-npm) or in ubunut type `sudo apt-get install npm` 
-9. Check whether NPM is succesfully installed has been installed by typing `npm --version` on terminal/commandline
-
-## Database and tables:
-Create the 2 databases and 2 tables for employee and salaryslab by excuting the mysql scripts.To do so, install any mysql client preferebly [mysql workbench](https://www.mysql.com/products/workbench) to run mysql scripts below:
-
-1) [create-employee.sql](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/sqlscript/create-employee.sql) : It is creating employee table to store emp id,name, dept,gender . 
-2) [create-salaryslab.sql](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/sqlscript/create-salaryslab.sql) : It is creating a salaryslab table with dept , deignation and salary as columns.The reason is to create a relation between department and designation to map them to fixed salary.It means employees with same designation in the same department will have same salary.
-
-
-## Booting the 3 micoservices, UI server, Gateway API server:
-
-1) ##### booting the UI server: 
-    Run the jar located [web-interfaces](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/web-interfaces/target/demo-0.0.1-SNAPSHOT.jar). It will run this service at port 8090:
-
-2) ##### booting the gateway server (nodejs):
-   You can change directory to [gateway-api](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/gateway-api).It will run this service at port 9999.
-
-    a) type `npm install` on terminal/commandline which will download all the dependencies specified in [package.json]
    
-    b) type `node gateway.js` to boot the gateway server
-
-3) ##### onboarding an employee service(java spring boot):
-   Run the jar located [employee-onboard-service-javaspring](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/employee-onboard-service-javaspring/target/demo-0.0.1-SNAPSHOT.jar). It will run this service at port 9090:
-   
-   type `java -jar demo-0.0.1-SNAPSHOT.jar` to start the service
-
-3) ##### department-salary service( python-flask): 
-   we can enable this service by changing directory to [create-deptmentandsalary-service-python](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/create-deptmentandsalary-service-python) and run salary.py.It will run the  service in port 5002:
-
-   type `python salary.py` to start the service
-
-4) ##### getting the salary of an employee service (nodejs):
-   You can change directory to [fetch-salary-service-nodej](https://github.com/satyamsah/microservice/tree/master/fetch-salary-service-nodejs). It will run the  service in port 3000.
-
-    a) type `npm install` on terminal/commandline which will download all the dependencies specified in [package.json]
-   
-    b) type `node server.js` to boot the server
+6) RMQ : It is used as the communication carrier between api gateway and python service. I also act as communication career between Spring Java service and nodejs service .
 
 ### consuming the micoservies using UI. Type the following entries in browser.
 
@@ -108,6 +28,121 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
 3) http://localhost:8090/addSalarySlab.html : It will ask for Department, Designation and Salary assigned. The salary is mapped to dept and designation. It will save the information in the salaryslab table.The call will redirect to the gateway API port 9999.
 
 4) http://localhost:8090/FindSalary.html : It will ask for Employee id to fetch the salary of the employee. Only numeric values are allowed. It will contact both the employee table and  salaryslab table. The employee id is auto-genreted numeric and is hidden from user's input. It starts from 1.The call will redirect to the gateway API port 9999.
+
+
+We have 3 servers: First on which dockerized miroservices are installed. Second in which RMQ installed.Third is for Jenkins.
+
+There is a modificaion in my use-case. I am having 2 RMQ instances. First,Native RMQ is running on a remote server(Server-2)(As per class use-case). I have completed this use-case. But here, I need to hardcode the ipaddress or hostname of remote RMQ inside my microservice code or microservie container /etc/hosts file. 
+
+Secondly I have my RQM continainer running on the same server as micorservices. This will help me not to touch any code in the micoservice. And each of the micoservice can interat with each other. A more elegant way to do this is through docker-swarm which is under development in `v2-docker` repoistory.
+
+
+### Pre- requisite (Server1):(skip if docker is installed):
+
+[docker](https://docs.docker.com/engine/installation/) should be insalled 
+  
+1) `git clone https://github.com/airavata-courses/satyamsah.git`
+
+2) `cd satyamsah/assignment2`
+3) `git checkout newdockerized`
+
+install docker :
+
+1) `chmod 777 installdocker.sh`
+2) `./installdocker.sh`
+
+Note(not a part of execution) : command to start a container in interactive mode : `docker run -it image-name /bin/bash`
+
+Note(not a part of execution) to login into a running container: `sudo docker exec -it gatewaycontainer bash`
+
+
+###  Run the web-ui server on docker(Server1):
+1) cd to [web-interfaces]
+
+2) `sudo docker build -f Dockerfile -t spring-boot-web-interface . `
+
+3)  `sudo docker run --name webui-container  --hostname webui-container -p 8090:8090 spring-boot-web-interface`
+
+4) `sudo docker restart conatinerid` 
+
+
+### Deploy mysql on Docker(Server1):
+#### Database and tables:
+Create the 2 databases and 2 tables for employee and salaryslab by excuting the mysql scripts.To do so, install any mysql client preferebly [mysql workbench](https://www.mysql.com/products/workbench) to run mysql scripts below.[create-employee.sql](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/sqlscript/create-employee.sql) :It is creating employee table to store emp id,name, dept,gender.[create-salaryslab.sql](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/sqlscript/create-salaryslab.sql) : It is creating a salaryslab table with dept , deignation and salary as columns.The reason is to create a relation between department and designation to map them to fixed salary.It means employees with same designation in the same department will have same salary
+
+1) `sudo docker pull mysql/mysql-server`
+
+2) `sudo docker run --name mysql-container --hostname mysql-container -e MYSQL_ROOT_PASSWORD=root123 -d --net overnet mysql/mysql-server`
+
+3) `sudo docker exec -it mysql-container mysql -uroot -p` and give the password set for the mysql connection.
+
+execute the commands in the script inside mysql console:
+
+1) [create-employee.sql](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/sqlscript/create-employee.sql)
+
+2) [create-salaryslab.sql](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/sqlscript/create-salaryslab.sql)
+
+Note (not an execution step): Other way to login is `sudo docker exec -it mysql-container bash` and  `mysql -u root -p`
+
+Note : exit the mysql console. It will run in the background
+
+### RMQ Intallation :
+There is a modificaion in my use-case. I am having 2 RMQ instances. First,Native RMQ is running on a remote server(Server-2)(As per class use-case). I have completed this use-case. But here , I need to hardcode the ipaddress or hostname of my microservice code or microservie container. 
+
+Secondly I have my RQM continainer running on the same server as micorservices. This will help me not to touch any code in the micoservice. And each of the micoservice can interat with each other. A more elegant way to do this is through docker-swarm which is under development in `v2-docker` repoistory.
+
+#### intall RMQ in remote server 2:
+
+`cd satyamsah/assignment2`   (main github directory)
+`chmod 777 rmqinstall.sh`
+`./rmqinstall.sh`
+
+#### dockerized RMQ Installation (server 1):
+
+1. type `sudo docker pull rabbitmq`
+
+2. type `sudo docker run -d --name rmq-container --hostname rmq-container --name rmq-container rabbitmq:3`
+
+
+### run the application in java-spring service on docker(Server1):
+
+1) cd to [employee-onboard-service-javaspring]. It is using server1 dockerized RMQ server :
+
+2)  `sudo docker build -f Dockerfile -t spring-boot-employee-onboard-image . `
+
+3)  `sudo docker run --name create-emp-container --hostname create-emp-container -p 9090:9090 --link rmq-container --link mysql-container spring-boot-employee-onboard-image`
+
+
+### run the python-flask service on docker(server-1):
+
+1) cd to [create-deptmentandsalary-service-python]. It is using remote RMQ- situated in remote server2:
+
+2) edit the file and change the ipaddress for the rmq server with your remote rmq server. Save it
+
+3)  `sudo docker build -f Dockerfile -t python-dept-salary-image . `
+
+4)  `sudo docker run --name create-salaryslab-container --hostname create-salaryslab-container --link mysql-container python-dept-salary-image`
+
+
+### run the gateway api server on docker(Server1):
+
+1) cd to [gateway-api].   It is using server2 RMQ: 
+
+2)  edit the file and change the ipaddress for the rmq server with your remote rmq server. Save it
+
+3) `sudo docker build -f Dockerfile -t gateway-image . `
+
+4)  `sudo docker run --name api-gateway-container --hostname api-gateway-container -p 9999:9999 gateway-image`
+
+
+### run the node-js service on docker(Server-1):
+
+1) cd to [fetch-salary-service-nodejs]:
+
+2)  `sudo docker build -f Dockerfile -t nodejs-image . `
+
+3)  `sudo docker run --name fetch-salary-container --hostname fetch-salary-container -p 3000:3000 --link rmq-container --link mysql-container nodejs-image`
+
 
 #### Proper Use-case scenario for testing end-to-end integration: 
 
@@ -123,6 +158,9 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
    Designation: SDE1  
    Department : IT  
    Salary: 20000  
+   
+
+   In the command line : type `sudo docker start api-gateway-container` (bug)
 
 3) Now,when navigate to `http://localhost:8090/FindSalary.html` and enter employee Id, e.g. 1 :
 
@@ -131,4 +169,6 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
 
 
    It will fetch you the salary.
+
+
 
