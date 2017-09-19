@@ -76,7 +76,7 @@ Create the 2 databases and 2 tables for employee and salaryslab by excuting the 
 
 1) `sudo docker pull mysql/mysql-server`
 
-2) `sudo docker run --name mysql-container --hostname mysql-container -e MYSQL_ROOT_PASSWORD=root123 -d --net overnet mysql/mysql-server`
+2) `sudo docker run --name mysql-container --hostname mysql-container -e MYSQL_ROOT_PASSWORD=root123 -d mysql/mysql-server`
 
 3) `sudo docker exec -it mysql-container mysql -uroot -p` and give the password set for the mysql connection.
 
