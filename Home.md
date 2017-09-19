@@ -123,7 +123,7 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 
 1) cd to [create-deptmentandsalary-service-python]. It is using remote RMQ- situated in remote server2:
 
-2) edit the file and change the ipaddress (149.165.157.170) for the rmq server with your remote rmq server. Save it
+2) edit the salary.py file and change the ipaddress (149.165.157.170) for the rmq server with your remote rmq server. Save it
 
 3)  `sudo docker build -f Dockerfile -t python-dept-salary-image . `
 
