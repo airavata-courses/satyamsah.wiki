@@ -32,12 +32,20 @@ It is microservice architecture using 3 service. In this project we are assuming
 
 We have 3 servers: First on which dockerized miroservices are installed. Second in which RMQ installed.Third is for Jenkins.
 
+
+Server 1: Microservices server(129.114.17.65 )
+
+Server 2: External RMQ Server(149.165.157.170)
+
+Server 3: Jenkins Server(129.114.104.55)
+
 There is a modificaion in my use-case. I am having 2 RMQ instances. First,Native RMQ is running on a remote server(Server-2)(As per class use-case). I have completed this use-case. But here, I need to hardcode the ipaddress or hostname of remote RMQ inside my microservice code or microservie container /etc/hosts file. 
 
 Secondly I have my RQM continainer running on the same server as micorservices. This will help me not to touch any code in the micoservice. And each of the micoservice can interat with each other. A more elegant way to do this is through docker-swarm which is under development in `v2-docker` repoistory.
 
 
-#### Pre- requisite (Server1 and Server2)::
+
+#### Pre- requisite (Server1)::
 
 [docker](https://docs.docker.com/engine/installation/) should be insalled (skip if docker is installed)  : 
   
@@ -51,6 +59,7 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 
 5) `chmod 777 installdocker.sh`
 6) `./installdocker.sh`
+
 
 
 ### Automated Step to build the whole system
