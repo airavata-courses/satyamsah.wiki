@@ -88,7 +88,7 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 
 
 
-### Manual steps to do build the whole system(If you want to do the main process):
+### Manual steps to do build the whole system(If you want to do the manual process):
 Note(not a part of execution) : command to start a container in interactive mode : `docker run -it image-name /bin/bash`
 
 Note(not a part of execution) to login into a running container: `sudo docker exec -it gatewaycontainer bash`
