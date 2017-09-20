@@ -37,7 +37,7 @@ There is a modificaion in my use-case. I am having 2 RMQ instances. First,Native
 Secondly I have my RQM continainer running on the same server as micorservices. This will help me not to touch any code in the micoservice. And each of the micoservice can interat with each other. A more elegant way to do this is through docker-swarm which is under development in `v2-docker` repoistory.
 
 
-### Pre- requisite (Server1 and Server2)::
+#### Pre- requisite (Server1 and Server2)::
 
 [docker](https://docs.docker.com/engine/installation/) should be insalled (skip if docker is installed)  : 
   
@@ -53,7 +53,7 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 6) `./installdocker.sh`
 
 
-#### Automated Step to build the whole system
+### Automated Step to build the whole system
 
 1) jenkins should be installed
 2) private key of the known which needed to be fed in jenkins as credentials. If the reviewer wants private key messge me
@@ -88,14 +88,14 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 
 
 
-#### Manual steps to do build the whole system(If you want to do the main process):
+### Manual steps to do build the whole system(If you want to do the main process):
 Note(not a part of execution) : command to start a container in interactive mode : `docker run -it image-name /bin/bash`
 
 Note(not a part of execution) to login into a running container: `sudo docker exec -it gatewaycontainer bash`
 
 
 
-###  Run the web-ui server on docker(Server1):
+####  Run the web-ui server on docker(Server1):
 1) cd to [web-interfaces]
 
 2) `sudo docker build -f Dockerfile -t spring-boot-web-interface . `
@@ -105,8 +105,8 @@ Note(not a part of execution) to login into a running container: `sudo docker ex
 
 
 
-### Deploy mysql on Docker(Server1):
-#### Database and tables:
+#### Deploy mysql on Docker(Server1):
+##### Database and tables:
 Create the 2 databases and 2 tables for employee and salaryslab by excuting the mysql scripts.To do so, install any mysql client preferebly [mysql workbench](https://www.mysql.com/products/workbench) to run mysql scripts below.[create-employee.sql](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/sqlscript/create-employee.sql) :It is creating employee table to store emp id,name, dept,gender.[create-salaryslab.sql](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/sqlscript/create-salaryslab.sql) : It is creating a salaryslab table with dept , deignation and salary as columns.The reason is to create a relation between department and designation to map them to fixed salary.It means employees with same designation in the same department will have same salary
 
 1) `sudo docker pull mysql/mysql-server`
@@ -125,12 +125,12 @@ Note (not an execution step): Other way to login is `sudo docker exec -it mysql-
 
 Note : exit the mysql console. It will run in the background
 
-### RMQ Intallation :
+#### RMQ Intallation :
 There is a modificaion in my use-case. I am having 2 RMQ instances. First,Native RMQ is running on a remote server(Server-2)(As per class use-case). I have completed this use-case. But here , I need to hardcode the ipaddress or hostname of my microservice code or microservie container. 
 
 Secondly I have my RQM continainer running on the same server as micorservices. This will help me not to touch any code in the micoservice. And each of the micoservice can interat with each other. A more elegant way to do this is through docker-swarm which is under development in `v2-docker` repoistory.
 
-#### intall RMQ in remote server 2:
+##### intall RMQ in remote server 2:
 
 `cd satyamsah/assignment2`  (main github directory)
 
@@ -138,14 +138,14 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 
 `./rmqinstall.sh`
 
-#### dockerized RMQ Installation (server 1):
+##### dockerized RMQ Installation (server 1):
 
 1. type `sudo docker pull rabbitmq`
 
 2. type `sudo docker run -d --name rmq-container --hostname rmq-container --name rmq-container rabbitmq:3`
 
 
-### run the application in java-spring service on docker(Server1):
+#### run the application in java-spring service on docker(Server1):
 
 1) cd to [employee-onboard-service-javaspring]. It is using server1 dockerized RMQ server :
 
@@ -154,7 +154,7 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 3)  `sudo docker run --name create-emp-container --hostname create-emp-container -p 9090:9090 --link rmq-container --link mysql-container spring-boot-employee-onboard-image`
 
 
-### run the python-flask service on docker(server-1):
+#### run the python-flask service on docker(server-1):
 
 1) cd to [create-deptmentandsalary-service-python]. It is using remote RMQ- situated in remote server2:
 
@@ -165,7 +165,7 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 4)  `sudo docker run --name create-salaryslab-container --hostname create-salaryslab-container --link mysql-container python-dept-salary-image`
 
 
-### run the gateway api server on docker(Server1):
+#### run the gateway api server on docker(Server1):
 
 1) cd to [gateway-api].   It is using server2 RMQ: 
 
@@ -176,7 +176,7 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 4)  `sudo docker run --name api-gateway-container --hostname api-gateway-container -p 9999:9999 gateway-image`
 
 
-### run the node-js service on docker(Server-1):
+#### run the node-js service on docker(Server-1):
 
 1) cd to [fetch-salary-service-nodejs]:
 
