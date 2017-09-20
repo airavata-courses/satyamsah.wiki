@@ -39,7 +39,7 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 
 ### Pre- requisite (Server1 and Server2)::
 
-[docker](https://docs.docker.com/engine/installation/) should be insalled 
+[docker](https://docs.docker.com/engine/installation/) should be insalled (skip if docker is installed)  : 
   
 1) `git clone https://github.com/airavata-courses/satyamsah.git`
 
@@ -49,15 +49,50 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 
 4)  `cd assignment2` 
 
+5) `chmod 777 installdocker.sh`
+6) `./installdocker.sh`
 
-### install docker (skip if docker is installed)  :
 
-1) `chmod 777 installdocker.sh`
-2) `./installdocker.sh`
+#### Automated Step to build the whole system
 
+1) jenkins should be installed
+2) private key of the known which needed to be fed in jenkins as credentials. If the reviewer wants private key messge me
+3) Put the contents of [jenkinsfile](https://github.com/airavata-courses/satyamsah/blob/newdockerized/assignment2/jenkinsfile) inside pipeline build script. Save and build it.
+
+4) The whole system including 6 container will take 5 mins to build. 
+
+#### Proper Use-case scenario for testing end-to-end integration: 
+
+1) one needs to feed-in proper entry in `http://localhost:8090/addemployee.html`
+
+   First Name : Kumar  
+   Gender : Male  
+   Department : IT  
+   Designation: SDE1  
+
+2) And the same kind of entry in the `http://localhost:8090/addSalarySlab.html`:
+
+   Designation: SDE1  
+   Department : IT  
+   Salary: 20000  
+   
+
+3) Now,when navigate to `http://localhost:8090/FindSalary.html` and enter employee Id, e.g. 1 :
+
+   Enter employee Id:(only numeric): 1  
+
+
+
+   It will fetch you the salary.
+
+
+
+
+#### Manual steps to do build the whole system(If you want to do the main process):
 Note(not a part of execution) : command to start a container in interactive mode : `docker run -it image-name /bin/bash`
 
 Note(not a part of execution) to login into a running container: `sudo docker exec -it gatewaycontainer bash`
+
 
 
 ###  Run the web-ui server on docker(Server1):
@@ -148,31 +183,4 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 2)  `sudo docker build -f Dockerfile -t nodejs-image . `
 
 3)  `sudo docker run --name fetch-salary-container --hostname fetch-salary-container -p 3000:3000 --link rmq-container --link mysql-container nodejs-image`
-
-
-#### Proper Use-case scenario for testing end-to-end integration: 
-
-1) one needs to feed-in proper entry in `http://localhost:8090/addemployee.html`
-
-   First Name : Kumar  
-   Gender : Male  
-   Department : IT  
-   Designation: SDE1  
-
-2) And the same kind of entry in the `http://localhost:8090/addSalarySlab.html`:
-
-   Designation: SDE1  
-   Department : IT  
-   Salary: 20000  
-   
-
-3) Now,when navigate to `http://localhost:8090/FindSalary.html` and enter employee Id, e.g. 1 :
-
-   Enter employee Id:(only numeric): 1  
-
-
-
-   It will fetch you the salary.
-
-
 
