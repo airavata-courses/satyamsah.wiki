@@ -1,6 +1,8 @@
 
 # Employee-Department-Salary Service
 
+I am using the newdockerized branch for submitting assignment 2 :
+
 
 ![alt text](https://github.com/airavata-courses/satyamsah/blob/master/assignment1/workflowdiagram.PNG)
 ## Description
