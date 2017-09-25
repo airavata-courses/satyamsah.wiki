@@ -8,7 +8,7 @@ I am using the `newdockerized` branch of the repo for submitting assignment 2 :
 ## Description
 It is microservice architecture using 3 service. In this project we are assuming that an employee working in a department will have same salary as the other employee working in the same department with same designation.So we can fetch the salary of the employee using the mapping of department and employee :
 
-1)  #### [UI interfaces](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/web-interfaces): The starting point is welcome page running on `http://localhost:8090/`. It is linked to all the UIs running on port 8090.
+1)  #### [UI interfaces](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/web-interfaces): The starting point is welcome page running on `http://<Remote-IP>:8090/`. It is linked to all the UIs running on port 8090.
 
 2)  #### [API gateway](https://github.com/airavata-courses/satyamsah/tree/master/assignment1/gateway-api): All the calls from each of UIs for respective microservice is calling respecting request mapping method in the API gateway service running in port 9999. It is written in node-js.
 
@@ -23,13 +23,13 @@ It is microservice architecture using 3 service. In this project we are assuming
 
 ### consuming the micoservies using UI. Type the following entries in browser.
 
-1) http://localhost:8090/: Welcome link for all the services. The links in the page will redirect to the following 3 mentioned web-links.
+1) http://<Remote-IP>:8090/: Welcome link for all the services. The links in the page will redirect to the following 3 mentioned web-links.
 
-2) http://localhost:8090/addemployee.html : It will ask for basic info of new employee: Name,Designation, Department,Gender. It will save the information in the employee table.The call will redirect to the gateway API port 9999.
+2) http://<Remote-IP>:8090/addemployee.html : It will ask for basic info of new employee: Name,Designation, Department,Gender. It will save the information in the employee table.The call will redirect to the gateway API port 9999.
 
-3) http://localhost:8090/addSalarySlab.html : It will ask for Department, Designation and Salary assigned. The salary is mapped to dept and designation. It will save the information in the salaryslab table.The call will redirect to the gateway API port 9999.
+3) http://<Remote-IP>:8090/addSalarySlab.html : It will ask for Department, Designation and Salary assigned. The salary is mapped to dept and designation. It will save the information in the salaryslab table.The call will redirect to the gateway API port 9999.
 
-4) http://localhost:8090/FindSalary.html : It will ask for Employee id to fetch the salary of the employee. Only numeric values are allowed. It will contact both the employee table and  salaryslab table. The employee id is auto-genreted numeric and is hidden from user's input. It starts from 1.The call will redirect to the gateway API port 9999.
+4) http://<Remote-IP>:8090/FindSalary.html : It will ask for Employee id to fetch the salary of the employee. Only numeric values are allowed. It will contact both the employee table and  salaryslab table. The employee id is auto-genreted numeric and is hidden from user's input. It starts from 1.The call will redirect to the gateway API port 9999.
 
 
 We have 3 servers: First on which dockerized miroservices are installed. Second in which RMQ installed.Third is for Jenkins.
@@ -74,21 +74,21 @@ Secondly I have my RQM continainer running on the same server as micorservices. 
 
 #### Proper Use-case scenario for testing end-to-end integration: 
 
-1) one needs to feed-in proper entry in `http://localhost:8090/addemployee.html`
+1) one needs to feed-in proper entry in `http://<Remote-IP>:8090/addemployee.html`
 
    First Name : Kumar  
    Gender : Male  
    Department : IT  
    Designation: SDE1  
 
-2) And the same kind of entry in the `http://localhost:8090/addSalarySlab.html`:
+2) And the same kind of entry in the `http://<Remote-IP>:8090/addSalarySlab.html`:
 
    Designation: SDE1  
    Department : IT  
    Salary: 20000  
    
 
-3) Now,when navigate to `http://localhost:8090/FindSalary.html` and enter employee Id, e.g. 1 :
+3) Now,when navigate to `http://<Remote-IP>:8090/FindSalary.html` and enter employee Id, e.g. 1 :
 
    Enter employee Id:(only numeric): 1  
 
