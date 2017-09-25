@@ -23,13 +23,13 @@ It is microservice architecture using 3 service. In this project we are assuming
 
 ### consuming the micoservies using UI. Type the following entries in browser.
 
-1) http://<Remote-IP>:8090/: Welcome link for all the services. The links in the page will redirect to the following 3 mentioned web-links.
+1) `http://<Remote-IP>:8090/`: Welcome link for all the services. The links in the page will redirect to the following 3 mentioned web-links.
 
-2) http://<Remote-IP>:8090/addemployee.html : It will ask for basic info of new employee: Name,Designation, Department,Gender. It will save the information in the employee table.The call will redirect to the gateway API port 9999.
+2) `http://<Remote-IP>:8090/addemployee.html` : It will ask for basic info of new employee: Name,Designation, Department,Gender. It will save the information in the employee table.The call will redirect to the gateway API port 9999.
 
-3) http://<Remote-IP>:8090/addSalarySlab.html : It will ask for Department, Designation and Salary assigned. The salary is mapped to dept and designation. It will save the information in the salaryslab table.The call will redirect to the gateway API port 9999.
+3) `http://<Remote-IP>:8090/addSalarySlab.html` : It will ask for Department, Designation and Salary assigned. The salary is mapped to dept and designation. It will save the information in the salaryslab table.The call will redirect to the gateway API port 9999.
 
-4) http://<Remote-IP>:8090/FindSalary.html : It will ask for Employee id to fetch the salary of the employee. Only numeric values are allowed. It will contact both the employee table and  salaryslab table. The employee id is auto-genreted numeric and is hidden from user's input. It starts from 1.The call will redirect to the gateway API port 9999.
+4) `http://<Remote-IP>:8090/FindSalary.html` : It will ask for Employee id to fetch the salary of the employee. Only numeric values are allowed. It will contact both the employee table and  salaryslab table. The employee id is auto-genreted numeric and is hidden from user's input. It starts from 1.The call will redirect to the gateway API port 9999.
 
 
 We have 3 servers: First on which dockerized miroservices are installed. Second in which RMQ installed.Third is for Jenkins.
