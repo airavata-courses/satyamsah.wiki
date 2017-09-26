@@ -37,7 +37,7 @@ We have 3 servers: First on which dockerized miroservices are installed. Second 
 
 Server 1: Microservices server(129.114.17.65 )
 
-Server 2: External RMQ Server(149.165.157.170)
+Server 2: External RMQ Server(149.165.157.170)(test/test)
 
 Server 3: Jenkins Server(129.114.104.55)
 
