@@ -37,7 +37,7 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
     2)   execute the steps to install thrift and follow readme.
 
  
-4) 'cd $GOPATH'
+4) `cd $GOPATH`
 5) create a directory named `src` under which is inside gopath:
 
 `mkdir src`
