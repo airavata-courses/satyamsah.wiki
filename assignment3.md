@@ -21,29 +21,29 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 ### To Do : GO client to get all the project under airavata
 
 ##### the main task is to replicate the task of Marcus: https://github.com/machristie/airavata-python3-client
-1) clone the current forked airavata repository
+1) clone the current forked airavata repository by:
+ `git clone https://github.com/satyamsah/airavata`
 2) install `go` by following the link : https://tecadmin.net/install-go-on-ubuntu/
-   
-    1) for example, lets say that the `gopath` is `$HOME/Projects/Proj1/`
-    2) make sure to note down the `gopath` directory you set
+   1) lets say that the `gopath` is `$HOME/Projects/Proj1/` and  make sure to note down the `gopath` directory you set
 
-3) cd ~
+3) `cd ~`
 
-3)  Installing thrift repo: Install thrift by  'cloning' and 'following the README' in 
+4)  Installing thrift repo. Install thrift by  'cloning' and 'following the README' in 
  the following repo "https://github.com/apache/thrift" : 
 
-    1)  `git clone "https://github.com/apache/thrift"`
-    2)   execute the steps to install thrift
+    1)  `git clone https://github.com/apache/thrift`
+    2)   execute the steps to install thrift and follow readme.
 
  
 4) cd $GOPATH
-5) create a directory named `src` under which is gopath:
+5) create a directory named `src` under which is inside gopath:
 
 `mkdir src`
 
-6) change directory to `src` and `mkdir thrift-lib` to create a subfolder `thrift-lib`. This will store all the native thrift go stubs which  are required to run go program.
+6) change directory to `src` and `thrift-lib`. This will store all the native thrift go stubs which  are required to run go program:
 
 `cd src`
+`mkdir thrift-lib`
 `cd thrift-lib` 
 
 6) copy all the go stubs located inside `~/thrift/lib/go/thrift`(Thrift-directory) to `src` subfolder of `thrift-lib`( gopath--src directory)
