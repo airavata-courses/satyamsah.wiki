@@ -52,7 +52,7 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 `cp -r ~/thrift/lib/go/thrift/* .`
 
-7) Airavata-repo: go to 'airavata/thrift-interface-descriptions/'
+7) Airavata-repo: go to 'airavata/thrift-interface-descriptions/':
 
 `cd ~/airavata/thrift-interface-descriptions/`
 
@@ -70,7 +70,7 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 12) If you don't have testdrive dev  credentials , contact me. I will share my credentials.:
 
-   `./build.sh <your-testdrive-dev-username> <your-testdrive-dev-password>
+   `./build.sh <your-testdrive-dev-username> <your-testdrive-dev-password>`
 
 13) You will get the list of projects in json format. Copy the json output
 
