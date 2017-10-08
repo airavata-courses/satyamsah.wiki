@@ -32,9 +32,9 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 4) This is gopath directory: create a directory named `src` under `$HOME/Projects/Proj1/` (which is gopath)
 
-5) cd `src` and `mkdir thrift-lib` to create a subfolder thrift-lib. This will store all the native thrift go stubs which 
+5) cd `src` and `mkdir thrift-lib` to create a subfolder `thrift-lib`. This will store all the native thrift go stubs which 
   are required to run go program.
-6) copy all the go stubs located inside `thrift/lib/go/thrift`(Thrift-directory) to `src` subfolder of `git.apache.org/thrift.git/lib/go/thrift`(gopath--src directory)
+6) copy all the go stubs located inside `thrift/lib/go/thrift`(Thrift-directory) to `src` subfolder of `thrift-lib`( gopath--src directory)
 
 7) Airavata-repo: go to `airavata/thrift-interface-descriptions/`
 
