@@ -46,34 +46,25 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 `cd src`
 
-`mkdir thrift-lib`
+`mkdir -p git.apache.org/thrift.git/lib/go/thrift`
 
-`cd thrift-lib` 
+`cd git.apache.org/thrift.git/lib/go/thrift`
 
 6) copy all the go stubs located inside '~/thrift/lib/go/thrift'(Thrift-directory) to 'src' subfolder of 'thrift-lib'( gopath--src directory)
 
 `cp -r ~/thrift/lib/go/thrift/* .`
 
-7) Airavata-repo: go to 'airavata/thrift-interface-descriptions/':
+7) Airavata-repo: go to 'airavata/tools/go-tools':
 
-`cd ~/airavata/thrift-interface-descriptions/`
-
-8) type to generate new folder 'go-gen' : 
-
-`thrift -r --gen go airavata-apis/airavata_api.thrift`
+`cd ~/airavata/tools/go-tools`
 
 
-9) copy all the go stubs generated in the 'go-gen' folder to 'src' folder of go-path:
+8) `chmod 777 build.sh` 
 
-`cp -r gen-go/ $GOPATH/src/ `
-
-
-11) `chmod 777 build.sh` 
-
-12) If you don't have testdrive dev  credentials , contact me. I will share my credentials.:
+9) If you don't have testdrive dev  credentials , contact me. I will share my credentials.:
 
    `./build.sh <your-testdrive-dev-username> <your-testdrive-dev-password>`
 
-13) You will get the list of projects in json format. Copy the json output
+10) You will get the list of projects in json format. Copy the json output
 
-14) Use any of the json formatter to see the result.
+11) Use any of the json formatter to see the result.
