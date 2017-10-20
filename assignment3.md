@@ -67,6 +67,4 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
    `./build.sh <your-testdrive-dev-username> <your-testdrive-dev-password>`
 
-13) You will get the list of projects in json format. Copy the json output
-
-14) Use any of the json formatter to see the result.
+13) You will get the list of projects in json format
