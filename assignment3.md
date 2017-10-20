@@ -59,6 +59,7 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 `cd ~/airavata/tools/go-tools`
 
+8) cp -r gen-go/* $GOPATH/src/
 
 8) `chmod 777 build.sh` 
 
