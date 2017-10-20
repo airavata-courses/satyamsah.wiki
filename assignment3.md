@@ -41,9 +41,9 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 5) `cd $GOPATH`
 6) create a directory named `src` under which is inside gopath:
 
-`mkdir src`
+      `mkdir src`
 
-7) change directory to 'src' and 'thrift-lib'. This will store all the native thrift go stubs which  are required to run go program:
+7) change directory to 'src' and create new dir 'git.apache.org/thrift.git/lib/go/thrift'. This will store all the native thrift go stubs which  are required to run go program:
 
 `cd src`
 
