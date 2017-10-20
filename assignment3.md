@@ -38,12 +38,12 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
     2)   execute the steps to install thrift and follow readme.
 
  
-4) `cd $GOPATH`
-5) create a directory named `src` under which is inside gopath:
+5) `cd $GOPATH`
+6) create a directory named `src` under which is inside gopath:
 
 `mkdir src`
 
-6) change directory to 'src' and 'thrift-lib'. This will store all the native thrift go stubs which  are required to run go program:
+7) change directory to 'src' and 'thrift-lib'. This will store all the native thrift go stubs which  are required to run go program:
 
 `cd src`
 
@@ -51,22 +51,22 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 `cd git.apache.org/thrift.git/lib/go/thrift`
 
-6) copy all the go stubs located inside '~/thrift/lib/go/thrift'(Thrift-directory) to 'src' subfolder of 'thrift-lib'( gopath--src directory)
+8) copy all the go stubs located inside '~/thrift/lib/go/thrift'(Thrift-directory) to 'src' subfolder of 'thrift-lib'( gopath--src directory)
 
 `cp -r ~/thrift/lib/go/thrift/* .`
 
-7) Airavata-repo: go to 'airavata/tools/go-tools':
+9) Airavata-repo: go to 'airavata/tools/go-tools':
 
 `cd ~/airavata/tools/go-tools`
 
-8) `cp -r gen-go/* $GOPATH/src/`
+10) `cp -r gen-go/* $GOPATH/src/`
 
-8) `chmod 777 build.sh` 
+11) `chmod 777 build.sh` 
 
-9) If you don't have testdrive dev  credentials , contact me. I will share my credentials.:
+12) If you don't have testdrive dev  credentials , contact me. I will share my credentials.:
 
    `./build.sh <your-testdrive-dev-username> <your-testdrive-dev-password>`
 
-10) You will get the list of projects in json format. Copy the json output
+13) You will get the list of projects in json format. Copy the json output
 
-11) Use any of the json formatter to see the result.
+14) Use any of the json formatter to see the result.
