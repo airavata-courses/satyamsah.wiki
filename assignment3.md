@@ -22,6 +22,7 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
 
 ##### the main task is to replicate the task of Marcus: https://github.com/machristie/airavata-python3-client
 1) clone the current forked airavata repository by:
+ `cd ~`
 
  `git clone https://github.com/satyamsah/airavata`
 
