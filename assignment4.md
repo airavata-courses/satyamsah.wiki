@@ -13,7 +13,7 @@
 2.Experimenting with dockerized backend components of airavata which needed to be deployed under different slave nodes in kubernetes setup.
 
 
-#### 10/16/2017
+#### 10/09/2017
 1. Understanding kubernetes
 
 2. Deploying sample dockerized apps in kubernetes cluster
