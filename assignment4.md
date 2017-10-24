@@ -1,8 +1,10 @@
+### Goal: Orchestration of Airavata Components:
 
-Current Status:
+
+#### Current Status:
 1. Deployed system components of kubernetes under 4 Jetstream vms
 
-2. Facing Issues with the dockerized components developed by classmates.
+2. Facing Issues with the dockerized back-end components developed by classmates.
 
 
 #### 10/16/2017
