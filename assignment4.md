@@ -1,6 +1,6 @@
 ### Goal: Orchestration of Airavata Components:
 
-
+[Jira](https://github.com/apache/airavata/pull/128)
 #### Current Status:
 1. Deployed management components of kubernetes in 4 Jetstream vms from scratch.
 
