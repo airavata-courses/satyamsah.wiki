@@ -1,22 +1,25 @@
-pull request : https://github.com/apache/airavata/pull/132
-
-jira story: https://issues.apache.org/jira/browse/AIRAVATA-2562
+### Goal: Orchestration of Airavata Components:
 
 
-deploy airavata using kubenrnetes
 
-git clone https://github.com/satyamsah/airavata.git
+#### install kubernetes management plane and make sure kubernetes is running properly
 
-cd airavata
+Use the link to install kubenetes using [kubeadm](https://kubernetes.io/docs/setup/independent/install-kubeadm/)
 
-git checkout orchestration
+#### deploy airavata using kubenrnetes
 
-cd dev-tools/orchestration/kubernetes/airavata-setup/
+1) `git clone https://github.com/satyamsah/airavata.git`
 
-kubectl create -f airavata-mq.yml
+2) `cd airavata`
 
-kubectl create -f airavata-base.yml
+2) `git checkout orchestration`
 
-kubectl create -f airavata-all-rc.yml
+3) `cd dev-tools/orchestration/kubernetes/airavata-setup/`
 
-kubectl create -f airavata-all-svc.yml
+4) `kubectl create -f airavata-mq.yml`
+
+5) `kubectl create -f airavata-base.yml`
+
+5) `kubectl create -f airavata-all-rc.yml`
+
+5) `kubectl create -f airavata-all-svc.yml`
