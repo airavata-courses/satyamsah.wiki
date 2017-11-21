@@ -1,5 +1,9 @@
 Goal: Orchestration of Airavata Components:
 
+[pull request](https://github.com/apache/airavata/pull/142)
+
+[jira story](https://issues.apache.org/jira/browse/AIRAVATA-2562)
+
 install kubernetes management plane and make sure kubernetes is running properly
 
 Use the link to install kubenetes using kubeadm
