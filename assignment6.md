@@ -4,7 +4,7 @@ Goal: Orchestration of Airavata Components:
 
 [jira story](https://issues.apache.org/jira/browse/AIRAVATA-2562)
 
-Step to build the whole system: [readme.md](https://github.com/satyamsah/airavata/blob/orch_kube/dev-tools/orchestration/kubernetes/README.md). Please do the following step by step.
+Step to build the whole system: [readme.md](https://github.com/satyamsah/airavata/blob/orch_kube/dev-tools/orchestration/kubernetes/README.md). Please do the follow step by step.
 
 I have used the dockerized app created by Jeffry. 
 
