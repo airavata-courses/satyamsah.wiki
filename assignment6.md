@@ -8,7 +8,7 @@ Step to build the whole system: [readme.md](https://github.com/satyamsah/airavat
 
 I have used the dockerized app created by Jeffry. 
 
-Task completed(11/20/2017):
+Task completed(11/17/2017):
 
 1) Created deployment modules in Kubernetes for airavata-base, zookeeper, mariadb and rabbit mq.
 
