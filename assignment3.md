@@ -25,6 +25,7 @@ https://issues.apache.org/jira/browse/AIRAVATA-2522 (Links to an external site.)
  `cd ~`
 
  `git clone https://github.com/satyamsah/airavata`
+
  `git checkout go_client`
 
 2) install 'go' by following the link : https://tecadmin.net/install-go-on-ubuntu/
