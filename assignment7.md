@@ -4,7 +4,7 @@ Airavata is being used by many scientist from many university. Each university u
 Here I will used ELK stack combning, Elasic search , logstash and Kibana.
 
 
-current task/completed task: 
+completed task: 
 
 1. deployed kafka caontainer
 
@@ -13,3 +13,5 @@ current task/completed task:
 3. integrated kafka with elk stack
 
 
+research:
+1. analyzing airavata code to understand logs
