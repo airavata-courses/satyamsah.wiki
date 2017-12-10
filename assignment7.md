@@ -15,4 +15,4 @@ completed task:
 
 research:
 1. analyzing airavata code to understand logs
-2. Integrated the logs of Airavta with ELK Stack
+2. Integrated the logs of Airavta(given by Marcus) with ELK Stack
