@@ -5,11 +5,8 @@ Here I will used ELK stack combning, Elasic search , logstash and Kibana.
 
 
 completed task: 
-
 1. deployed kafka caontainer
-
 2. deployed elk stack 
-
 3. integrated kafka with elk stack
 
 
