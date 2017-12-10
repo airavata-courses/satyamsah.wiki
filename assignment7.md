@@ -9,6 +9,7 @@ completed task:
 2. deployed elk stack 
 3. integrated kafka with elk stack
 
+Step to build the whole system: readme.md(https://github.com/satyamsah/airavata/blob/elk_stack/dev-tools/elk_stack/README.md). Please do the follow step by step.
 
 research:
 1. analyzing airavata code to understand logs
