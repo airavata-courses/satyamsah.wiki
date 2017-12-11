@@ -14,3 +14,4 @@ Step to build the whole system:[readme.md](https://github.com/satyamsah/airavata
 research:
 1. analyzing airavata code to understand logs
 2. Understood class level logs of airavata
+3. able to retrieve class level logs using kibana interface
