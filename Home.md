@@ -12,7 +12,7 @@ FA17-BL-CSCI-B649-35071
 										Kumar Satyam
                          					Email-id: ksatyam@indiana.edu 
 
-Table of Contents:
+`Table of Contents:
 Assignment 1:  Develop a set of micro services 
 Assignment 2: Deployment of Dockerized microservices 
 Assignment 3: Golang client for airavata
@@ -20,7 +20,7 @@ Assignment 4: Understanding and deploying Kubernetes in single node
 Assignment 5: Orchestration of Backend of Airavata using K8S: Part 1
 Assignment 6: Orchestration of Backend of Airavata using K8S: Part 2
 Assignment 7: Fetching client level logs using ELK stack
-
+`
 
 
  
