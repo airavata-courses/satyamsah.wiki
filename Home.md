@@ -28,7 +28,7 @@ Assignment 6: Orchestration of Backend of Airavata using K8S: Part 2
 Assignment 7: Fetching client level logs using ELK stack
 
 
-#### Assignment 1:
+## Assignment 1:
 
 
 ### Problem statement:
@@ -40,21 +40,21 @@ Develop a set of micro services including few components in 3 different programm
  I developed a microservice architecture using 3 services and an API gateway. In this project we are assuming that an employee working in a department will have same salary as the other employee working in the same department with same designation. So, we can fetch the salary of the employee using the mapping of department and employee. This architecture had 3 services ‘onboarding an employee service’, ‘department-salary service’ and ‘fetching salary of an employee service’. It had UI interface and API gateway as well.
 
 
-Contribution:
+### Contribution:
 
 Wiki link: https://github.com/airavata-courses/satyamsah/wiki/Assignment1
 
 
-Evaluation
+### Evaluation
 
 The whole set was tested by me and associate instructors locally.
 
 
 
-### Assignment 2:
+## Assignment 2:
 
 
-Problem statement:
+### Problem statement:
 
 Dockerized all the microservices developed in assignment 1. Use RabbitMQ for communication between the microservice. Use continuous deployment to deploy whole setup using Jenkins
 
@@ -77,7 +77,7 @@ The whole set was tested by me and associate instructors.
 
 
 
-#### Assignment 3: 
+## Assignment 3: 
 
 
 ### Problem statement:
@@ -110,7 +110,7 @@ The whole setup was tested associate instructors locally
 
 
 
-#### Assignment 4: 
+## Assignment 4: 
 
 ### Problem statement:
 
@@ -143,7 +143,7 @@ Since Jeffry was working on dependent sub task to the dockerizing the backend of
 https://github.com/apache/airavata/pull/128
 
 
-#### Assignment 5: 
+## Assignment 5: 
 
 
 ### Problem statement:
@@ -183,7 +183,7 @@ Since Jeffry was working on dependent sub task related to the same issue, I cons
  https://github.com/apache/airavata/pull/132 (Links to an external site.)Links to an external site.
 
 
-#### Assignment 6: 
+## Assignment 6: 
 
 
 ### Problem statement:
@@ -221,7 +221,7 @@ https://github.com/apache/airavata/pull/142
 
 
 
-#### Assignment 7:
+## Assignment 7:
 
 
 ### Problem statement:
