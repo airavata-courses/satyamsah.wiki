@@ -28,7 +28,7 @@ Assignment 6: Orchestration of Backend of Airavata using K8S: Part 2
 Assignment 7: Fetching client level logs using ELK stack
 
 
-Assignment 1:
+### Assignment 1:
 
 
 Problem statement:
@@ -52,7 +52,7 @@ The whole set was tested by me and associate instructors locally.
 
 
 
-Assignment 2:
+### Assignment 2:
 
 
 Problem statement:
@@ -78,7 +78,7 @@ The whole set was tested by me and associate instructors.
 
 
 
-Assignment 3: 
+### Assignment 3: 
 
 
 Problem statement:
@@ -111,7 +111,7 @@ The whole setup was tested associate instructors locally
 
 
 
-Assignment 4: 
+### Assignment 4: 
 
 Problem statement:
 
@@ -144,7 +144,7 @@ List all your commits, pull request:
 https://github.com/apache/airavata/pull/128
 
 
-Assignment 5: 
+### Assignment 5: 
 
 
 Problem statement:
@@ -184,7 +184,7 @@ pull requests:
  https://github.com/apache/airavata/pull/132 (Links to an external site.)Links to an external site.
 
 
-Assignment 6: 
+### Assignment 6: 
 
 
 Problem statement:
@@ -222,7 +222,7 @@ https://github.com/apache/airavata/pull/142
 
 
 
-Assignment 7:
+### Assignment 7:
 
 
 Problem statement:
