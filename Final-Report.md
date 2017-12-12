@@ -28,8 +28,6 @@ Assignment 6: Orchestration of Backend of Airavata using K8S: Part 2
 Assignment 7: Fetching client level logs using ELK stack
 
 
-
- 
 Assignment 1:
 
 
