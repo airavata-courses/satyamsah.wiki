@@ -13,6 +13,8 @@ FA17-BL-CSCI-B649-35071
                          					Email-id: ksatyam@indiana.edu 
 
 Table of Contents:
+
+
 Assignment 1:  Develop a set of micro services 
 
 Assignment 2: Deployment of Dockerized microservices 
